@@ -1,0 +1,16 @@
+{
+  "name": "jmode-checker",
+  "version": "0.1.0",
+  "description": "Strict JSONL checker for model outputs with first offending byte reporting.",
+  "type": "module",
+  "bin": {
+    "jmode": "./src/cli.ts"
+  },
+  "scripts": {
+    "check": "node --experimental-strip-types --check src/jsonmode.ts && node --experimental-strip-types --check src/cli.ts && node --experimental-strip-types --check tests/jsonmode.test.ts",
+    "test": "node --experimental-strip-types --test tests/*.test.ts",
+    "jmode": "node --experimental-strip-types src/cli.ts"
+  },
+  "author": "Nora Walsh",
+  "license": "MIT"
+}
